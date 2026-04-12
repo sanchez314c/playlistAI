@@ -1,0 +1,11 @@
+# YouTube Playlist Organizer - Dependencies
+
+# Google API Client
+google-api-python-client>=2.100.0
+
+# OAuth Authentication
+google-auth-httplib2>=0.1.0
+google-auth-oauthlib>=1.0.0
+
+# Testing (optional - for development)
+# pytest>=7.0.0
