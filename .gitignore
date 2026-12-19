@@ -117,3 +117,4 @@ client_secret.json
 
 # Sensitive data files
 data/
+!.env.example
