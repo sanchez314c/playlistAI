@@ -118,3 +118,8 @@ client_secret.json
 # Sensitive data files
 data/
 !.env.example
+
+# Local archives, state, and secrets
+*.db-wal
+*.db-shm
+*.sqlite3-journal
